@@ -72,9 +72,7 @@ java TokoBunga
 ![Tampilan awal](screenshot-1-awal.png)
 
 ### Keranjang berisi bunga
-![Keranjang](screenshot-2-k![Uploading Screenshot 2026-12-14 030927.png…]()
-<img width="1005" height="585" alt="Screenshot 2026-12-14 030850" src="https://github.com/user-attachments/assets/3e44b7a6-c96d-43bb-ac5f-5cb89ec42c2f" />
-eranjang.png)
+![Keranjang](screenshot-2-keranjang.png)
 
 ### Struk checkout
 ![Struk](screenshot-3-struk.png)
